@@ -18,7 +18,7 @@ export function EndCreditsFooter() {
         </h2>
 
         <p className="font-[family-name:var(--font-typewriter)] text-[11px] leading-relaxed text-[#F4EDD6]/70">
-          Confirm the address via WhatsApp
+
         </p>
 
         <div className="pt-4">
