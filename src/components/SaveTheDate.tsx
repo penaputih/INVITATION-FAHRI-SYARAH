@@ -108,10 +108,10 @@ export function SaveTheDate() {
 
             <div className="mt-3 grid grid-cols-4 gap-2">
               {[
-                { label: 'Hari', value: String(countdown.days) },
-                { label: 'Jam', value: pad(countdown.hours) },
-                { label: 'Menit', value: pad(countdown.minutes) },
-                { label: 'Detik', value: pad(countdown.seconds) },
+                { label: 'Day', value: String(countdown.days) },
+                { label: 'Hour', value: pad(countdown.hours) },
+                { label: 'Minute', value: pad(countdown.minutes) },
+                { label: 'Second', value: pad(countdown.seconds) },
               ].map((unit) => (
                 <div
                   key={unit.label}
