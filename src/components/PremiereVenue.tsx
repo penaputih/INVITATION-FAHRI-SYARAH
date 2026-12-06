@@ -141,7 +141,7 @@ export function PremiereVenue({ pulseKey = 0 }: PremiereVenueProps) {
                 ) : (
                   <>
                     <Copy className="h-3.5 w-3.5 text-[#F5D07A]" />
-                    <span>Salin Alamat</span>
+                    <span>Copy Address</span>
                   </>
                 )}
               </motion.button>

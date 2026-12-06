@@ -18,8 +18,7 @@ export function EndCreditsFooter() {
         </h2>
 
         <p className="font-[family-name:var(--font-typewriter)] text-[11px] leading-relaxed text-[#F4EDD6]/70">
-          Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila
-          Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.
+          Confirm the address via WhatsApp
         </p>
 
         <div className="pt-4">

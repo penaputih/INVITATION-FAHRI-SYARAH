@@ -158,7 +158,7 @@ export function SaveTheDate() {
                 className="inline-flex min-h-[42px] cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-[#5B3320]/35 bg-[#FDF6EC] px-3 py-2 text-[11px] font-semibold tracking-wide text-[#5B3320] transition-colors hover:bg-[#EFE5D1]"
               >
                 <Download className="h-3.5 w-3.5" />
-                <span>Simpan (.ics)</span>
+                <span>Save (.ics)</span>
               </motion.button>
             </div>
           </div>

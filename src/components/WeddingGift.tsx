@@ -93,17 +93,15 @@ export function WeddingGift({ pulseKey = 0 }: WeddingGiftProps) {
                 role="tab"
                 aria-selected={selected}
                 onClick={() => setActiveTab(key)}
-                className={`relative flex min-h-[42px] cursor-pointer items-center justify-center gap-1.5 rounded-lg text-xs font-semibold transition-colors ${
-                  selected ? 'text-[#FDF6EC]' : 'text-[#5B3320]/80'
-                }`}
+                className={`relative flex min-h-[42px] cursor-pointer items-center justify-center gap-1.5 rounded-lg text-xs font-semibold transition-colors ${selected ? 'text-[#FDF6EC]' : 'text-[#5B3320]/80'
+                  }`}
               >
                 {selected && (
                   <motion.span
                     layoutId="gift-tab-pill"
                     transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                    className={`absolute inset-0 rounded-lg shadow-sm ${
-                      key === 'bank' ? 'bg-[#5B3320]' : 'bg-[#113D36]'
-                    }`}
+                    className={`absolute inset-0 rounded-lg shadow-sm ${key === 'bank' ? 'bg-[#5B3320]' : 'bg-[#113D36]'
+                      }`}
                   />
                 )}
                 <TabIcon className="relative z-10 h-3.5 w-3.5" />
@@ -173,12 +171,12 @@ export function WeddingGift({ pulseKey = 0 }: WeddingGiftProps) {
                         {isCopied ? (
                           <>
                             <Check className="h-3.5 w-3.5 text-[#113D36]" />
-                            <span className="text-[#113D36]">Tersalin</span>
+                            <span className="text-[#113D36]">Copied</span>
                           </>
                         ) : (
                           <>
                             <Copy className="h-3.5 w-3.5" />
-                            <span>Salin</span>
+                            <span>Copy</span>
                           </>
                         )}
                       </motion.button>
@@ -204,7 +202,7 @@ export function WeddingGift({ pulseKey = 0 }: WeddingGiftProps) {
             className="mt-4 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-[#113D36] px-6 py-2.5 text-xs font-semibold tracking-wide text-[#FDF6EC] shadow-sm transition-colors hover:bg-[#19574D]"
           >
             <MessageCircle className="h-4 w-4 text-[#F5D07A]" />
-            <span>Konfirmasi Alamat via WhatsApp</span>
+            <span>Confirm the address via WhatsApp</span>
           </motion.a>
         </div>
       </RevealSection>

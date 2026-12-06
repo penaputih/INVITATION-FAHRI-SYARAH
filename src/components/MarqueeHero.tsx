@@ -192,7 +192,7 @@ export function MarqueeHero({
                   Front Row Seat Reserved For
                 </p>
                 <p className="mt-0.5 truncate font-[family-name:var(--font-sans)] text-base font-semibold text-[#FDF6EC]">
-                  {guestName || 'Dear Special Guest'}
+                  {guestName || 'Front Row Seat Reserved for You'}
                 </p>
               </div>
 
@@ -208,9 +208,6 @@ export function MarqueeHero({
                 <span>Open Invitation</span>
               </motion.button>
 
-              <p className="font-[family-name:var(--font-typewriter)] text-[10px] tracking-[0.12em] text-[#FDF6EC]/60">
-                Tap untuk membuka undangan
-              </p>
             </motion.div>
           ) : (
             <motion.div

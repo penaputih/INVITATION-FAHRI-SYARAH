@@ -65,8 +65,8 @@ export const WEDDING_DATA = {
     fullName: 'Syarah Fauziah, S.Pd',
     subtitle: 'His Forever Co-Star',
     photo: '/images/Bride.jpeg',
-    instagramHandle: '@syarahfauziah',
-    instagramUrl: 'https://instagram.com/syarahfauziah',
+    instagramHandle: '@syarahzh',
+    instagramUrl: 'https://instagram.com/syarahzh',
   },
 
   groom: {
@@ -74,8 +74,8 @@ export const WEDDING_DATA = {
     fullName: 'Fahrijal Nasri Alghifari, S.Sos',
     subtitle: 'Her Greatest Adventure',
     photo: '/images/Groom.jpeg',
-    instagramHandle: '@fahrijalnasri',
-    instagramUrl: 'https://instagram.com/fahrijalnasri',
+    instagramHandle: '@waxx_69',
+    instagramUrl: 'https://instagram.com/waxx_69',
   },
 
   venue: {
@@ -178,9 +178,9 @@ export const WEDDING_DATA = {
 
   parcelWhatsApp: {
     // Dummy WhatsApp number (Indonesian format without +)
-    phoneNumber: '089509186603',
+    phoneNumber: '6289509186603',
     prefilledMessage:
-      'Halo Fahri & Syarah! Selamat atas pernikahannya. Saya ingin mengirimkan kado/parcel untuk kalian, boleh minta alamat lengkap pengirimannya?',
+      'Halo Fahri & Syarah! Congratulations on the wedding. I want to send a gift/parcel for you, can I have the full delivery address?',
   },
 
   filmGallery: [
